@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "christie-wd",
+	"name": "christie-wd",
+	"shortname": "WD",
+	"description": "Sends commands to Christie Widget Designer",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-christie-wd.git",
+	"bugs": "https://github.com/bitfocus/companion-module-christie-wd/issues",
+	"maintainers": [
+		{
+			"name": "Daniel Kaminski",
+			"email": "daniel@dk-production.de"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": ["christiewd"],
+	"manufacturer": "Christie",
+	"products": ["Widget Designer"],
+	"keywords": ["Media server", "Pandoras Box", "Show control"]
+}
